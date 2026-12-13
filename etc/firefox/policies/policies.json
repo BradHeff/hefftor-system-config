@@ -11,6 +11,10 @@
       "datareporting.policy.firstRunURL": {
         "Value": "",
         "Status": "default"
+      },
+      "datareporting.policy.dataSubmissionPolicyBypassNotification": {
+        "Value": true,
+        "Status": "default"
       }
     }
   }
