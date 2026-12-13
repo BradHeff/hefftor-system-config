@@ -1,0 +1,17 @@
+{
+  "policies": {
+    "OverrideFirstRunPage": "",
+    "OverridePostUpdatePage": "",
+    "UserMessaging": {
+      "SkipOnboarding": true,
+      "MoreFromMozilla": false,
+      "Locked": false
+    },
+    "Preferences": {
+      "datareporting.policy.firstRunURL": {
+        "Value": "",
+        "Status": "default"
+      }
+    }
+  }
+}
